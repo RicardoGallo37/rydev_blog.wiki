@@ -20,23 +20,31 @@ git clone https://github.com/username/rydev-blog.git
 
 In VS Code, click on the Dsim-Desktop extension, then click on "Open a Project" as seen in the image below.
 
-*image...*
+<p align="left">
+<img src = https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/open_dsim_pry.PNG?raw=true)
+</p>
 
 Select the desired project, in this case **modules_verif.dpf**.
 
-*image...*
+<p align="left">
+<img src = https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/select_modules_verif_pry.PNG?raw=true"/>
+</p>
 
 ### __Compile the Source Files__
 
-With the project open, locate all the RTL blocks to simulate in the Library configuration. To compile the DUT library, click on "Compile Project."
+With the project open, locate all the RTL blocks to simulate in the Library configuration. To compile all, click on "Compile Project."
 
-*image...*
+<p align="left">
+<img src = https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/compile_dut_libs.PNG?raw=true"/>
+</p>
 
 ### __Simulate__
 
 With the files compiled, go to the simulation configuration section. Run a testbench for each DUT by clicking "Run" on the desired simulation.
 
-*image...*
+<p align="left">
+<img src = https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/run_sim.PNG?raw=true"/>
+</p>
 
 ## __Results__
 
@@ -54,13 +62,16 @@ With the files compiled, go to the simulation configuration section. Run a testb
 
 To visualize these timing diagrams, select the .mxd file you want to view, then select the signals of the simulated DUT.
 
-*image...*
+<p align="left">
+<img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/open_waves.PNG?raw=true"/>
+</p>
 
 Finally, insert the signals and use the tools to navigate the diagram.
 
-*image...*
+<p align="left">
+<img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/view_signals.PNG?raw=true"/>
+</p>
 
-   
 ## __Conclusions__
 
 - 
