@@ -1,5 +1,7 @@
 # Using Dsim Simulator to Verify RTL Designs
 
+This demo focuses on leveraging the Dsim simulator to validate RTL designs, featuring generic components such as UART, adders, and decoders.
+ It demonstrates the process of simulating and testing these designs using Dsim, highlighting its basic capabilities in ensuring thorough validation and performance evaluation.
 
 ## __Prerequisites__
 
@@ -12,9 +14,13 @@ git clone https://github.com/username/rydev-blog.git
   
 ## __Running the Dsim Demo Project__
 
+In the repository, we have prepared a project that will be used for demonstration, so make sure to start with these steps.
+
 1. Open Visual Studio Code.
 2. Open the cloned repository folder `rydev-blog` in VS Code.
 3. Ensure Dsim extension is installed and enabled.
+
+Let's now proceed to learn how to run an existing Dsim project.
 
 ### __Open the Dsim Project__
 
@@ -48,6 +54,8 @@ With the files compiled, go to the simulation configuration section. Run a testb
 
 ## __Results__
 
+Explore the generated output, logfiles, and waveform visualizations to analyze simulation results effectively.
+
 ### __Output Terminal__
 
 - When the simulation is executed, the output terminal displays the tasks of the simulator and the testbench. It also shows any errors or warnings that need to be corrected.
@@ -60,18 +68,22 @@ With the files compiled, go to the simulation configuration section. Run a testb
 
 - The simulations are configured to generate a value change dump file that contains the testbench signals over time.
 
-To visualize these timing diagrams, select the .mxd file you want to view, then select the signals of the simulated DUT.
+    To visualize these timing diagrams, select the .mxd file you want to view, then select the signals of the simulated DUT.
 
-<p align="left">
-<img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/open_waves.PNG?raw=true"/>
-</p>
+    <p align="left">
+    <img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/open_waves.PNG?raw=true"/>
+    </p>
 
-Finally, insert the signals and use the tools to navigate the diagram.
+    Finally, insert the signals and use the tools to navigate the diagram.
 
-<p align="left">
-<img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/view_signals.PNG?raw=true"/>
-</p>
+    <p align="left">
+    <img src= "https://github.com/RicardoGallo37/rydev_blog/blob/master/doc/wiki_img/view_signals.PNG?raw=true"/>
+    </p>
 
 ## __Conclusions__
 
-- 
+The demo illustrates how Dsim facilitates efficient RTL design verification from within Visual Studio Code, emphasizing its role in improving development processes by providing robust testing and simulation environments.
+
+## Tips
+
+- **Compile Designs After Making Changes:** remember to compile your designs after fixing errors or making modifications before running simulations again. This ensures that the latest changes are accurately reflected in your simulations.
